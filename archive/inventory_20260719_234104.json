@@ -1,0 +1,806 @@
+{
+  "generated_at": "2026-07-19T23:41:04",
+  "system": "Windows",
+  "release": "11",
+  "machine": "AMD64",
+  "apps": [
+    {
+      "name": "IK Product Manager",
+      "version": "1.1.12",
+      "publisher": "IK Multimedia",
+      "install_date": ""
+    },
+    {
+      "name": "AMD Software",
+      "version": "24.30.66",
+      "publisher": "Advanced Micro Devices, Inc.",
+      "install_date": ""
+    },
+    {
+      "name": "AMD Ryzen Master",
+      "version": "2.14.1.3277",
+      "publisher": "Advanced Micro Devices, Inc.",
+      "install_date": ""
+    },
+    {
+      "name": "BLEASS Arpeggiator for Pro Tools 1.1.5",
+      "version": "1.1.5",
+      "publisher": "",
+      "install_date": "20260516"
+    },
+    {
+      "name": "Docker Desktop",
+      "version": "4.80.0",
+      "publisher": "Docker Inc.",
+      "install_date": ""
+    },
+    {
+      "name": "EON-Arp MIDI version 1.1.0.0",
+      "version": "1.1.0.0",
+      "publisher": "",
+      "install_date": "20260516"
+    },
+    {
+      "name": "Everything 1.4.1.1030 (x64)",
+      "version": "1.4.1.1030",
+      "publisher": "voidtools",
+      "install_date": ""
+    },
+    {
+      "name": "GIGABYTE SSD Firmware Update Tool",
+      "version": "24.06.19.01",
+      "publisher": "GIGABYTE",
+      "install_date": ""
+    },
+    {
+      "name": "GBT_Dynamic_Lighting_Lib_UC 25.07.21.01",
+      "version": "25.07.21.01",
+      "publisher": "GIGABYTE",
+      "install_date": ""
+    },
+    {
+      "name": "GBT_MB_Update",
+      "version": "26.06.29.01",
+      "publisher": "GIGABYTE",
+      "install_date": ""
+    },
+    {
+      "name": "GBT_rgbMotherboard_UC 26.03.25.01",
+      "version": "26.03.25.01",
+      "publisher": "GIGABYTE",
+      "install_date": ""
+    },
+    {
+      "name": "GBT_RGB_Sync_Control 26.06.05.01",
+      "version": "26.06.05.01",
+      "publisher": "GIGABYTE",
+      "install_date": ""
+    },
+    {
+      "name": "GIGABYTE Control Center 26.06.29.01",
+      "version": "26.06.29.01",
+      "publisher": "GIGABYTE",
+      "install_date": ""
+    },
+    {
+      "name": "GIMP 3.2.4",
+      "version": "3.2.4.0",
+      "publisher": "The GIMP Team",
+      "install_date": "20260508"
+    },
+    {
+      "name": "Git",
+      "version": "2.55.0.3",
+      "publisher": "The Git Development Community",
+      "install_date": "20260719"
+    },
+    {
+      "name": "Groove Shaper LITE version 1.0.4",
+      "version": "1.0.4",
+      "publisher": "Pitch Innovations, LLC.",
+      "install_date": "20260516"
+    },
+    {
+      "name": "GIGABYTE Performance Library",
+      "version": "26.06.03.01",
+      "publisher": "GIGABYTE",
+      "install_date": ""
+    },
+    {
+      "name": "GIGABYTE Storage Library",
+      "version": "26.07.03.01",
+      "publisher": "GIGABYTE",
+      "install_date": ""
+    },
+    {
+      "name": "Mozilla Firefox (x64 en-US)",
+      "version": "152.0.6",
+      "publisher": "Mozilla",
+      "install_date": ""
+    },
+    {
+      "name": "Mozilla Maintenance Service",
+      "version": "149.0.2",
+      "publisher": "Mozilla",
+      "install_date": ""
+    },
+    {
+      "name": "Notepad++ (64-bit x64)",
+      "version": "8.9.6.4",
+      "publisher": "Notepad++ Team",
+      "install_date": ""
+    },
+    {
+      "name": "Microsoft OneDrive",
+      "version": "26.119.0622.0003",
+      "publisher": "Microsoft Corporation",
+      "install_date": ""
+    },
+    {
+      "name": "OpenSSL 3.6.2 (64-bit)",
+      "version": "3.6.2",
+      "publisher": "OpenSSL Win64 Installer Team",
+      "install_date": "20260415"
+    },
+    {
+      "name": "Microsoft Office Professional Plus 2016 - it-it",
+      "version": "16.0.19127.20302",
+      "publisher": "Microsoft Corporation",
+      "install_date": ""
+    },
+    {
+      "name": "Riffer version 3.1.4",
+      "version": "3.1.4",
+      "publisher": "",
+      "install_date": "20260516"
+    },
+    {
+      "name": "RustDesk",
+      "version": "1.4.6",
+      "publisher": "RustDesk",
+      "install_date": ""
+    },
+    {
+      "name": "RX 11 Spectral Editor AAX Plugin",
+      "version": "11.2.0",
+      "publisher": "iZotope, Inc.",
+      "install_date": "20260516"
+    },
+    {
+      "name": "Seqund Lite AAX version 1.0.15",
+      "version": "1.0.15",
+      "publisher": "",
+      "install_date": "20260516"
+    },
+    {
+      "name": "SoundFlow version 6.2.0",
+      "version": "6.2.0",
+      "publisher": "",
+      "install_date": "20260516"
+    },
+    {
+      "name": "Pro Tools - Splice",
+      "version": "1.0.0",
+      "publisher": "Distributed Creation Inc.",
+      "install_date": "20260516"
+    },
+    {
+      "name": "Baldur's Gate 3",
+      "version": "",
+      "publisher": "Larian Studios",
+      "install_date": ""
+    },
+    {
+      "name": "Cyberpunk 2077",
+      "version": "",
+      "publisher": "CD PROJEKT RED",
+      "install_date": ""
+    },
+    {
+      "name": "Pathfinder: Wrath of the Righteous - Enhanced Edition",
+      "version": "",
+      "publisher": "Owlcat Games",
+      "install_date": ""
+    },
+    {
+      "name": "Pillars of Eternity",
+      "version": "",
+      "publisher": "Obsidian Entertainment",
+      "install_date": ""
+    },
+    {
+      "name": "Demeo x Dungeons & Dragons: Battlemarked",
+      "version": "",
+      "publisher": "Resolution Games",
+      "install_date": ""
+    },
+    {
+      "name": "Skyrim Script Extender (SKSE)",
+      "version": "",
+      "publisher": "The SKSE Team",
+      "install_date": ""
+    },
+    {
+      "name": "Divinity: Original Sin 2",
+      "version": "",
+      "publisher": "Larian Studios",
+      "install_date": ""
+    },
+    {
+      "name": "The Elder Scrolls V: Skyrim Special Edition",
+      "version": "",
+      "publisher": "Bethesda Game Studios",
+      "install_date": ""
+    },
+    {
+      "name": "AMD Ryzen Master",
+      "version": "2.14.1.3277",
+      "publisher": "Advanced Micro Devices, Inc.",
+      "install_date": "20250916"
+    },
+    {
+      "name": "VelocityControl",
+      "version": "26.4.0.175",
+      "publisher": "Avid Technology, Inc.",
+      "install_date": "20260516"
+    },
+    {
+      "name": "Avid Link",
+      "version": "26.4.0.4668",
+      "publisher": "Avid Technology, Inc.",
+      "install_date": "20260515"
+    },
+    {
+      "name": "WD_BLACK AN1500",
+      "version": "1.0.12.0",
+      "publisher": "ENE TECHNOLOGY INC.",
+      "install_date": "20260709"
+    },
+    {
+      "name": "Oracle VirtualBox 7.2.8",
+      "version": "7.2.8",
+      "publisher": "Oracle and/or its affiliates",
+      "install_date": "20260520"
+    },
+    {
+      "name": "Microsoft GameInput",
+      "version": "3.3.221.0",
+      "publisher": "Microsoft Corporation",
+      "install_date": "20260519"
+    },
+    {
+      "name": "Zabbix Agent 2 (64-bit)",
+      "version": "7.4.9.2400",
+      "publisher": "Zabbix SIA",
+      "install_date": "20260417"
+    },
+    {
+      "name": "Python 3.14.4 Tcl/Tk Support (64-bit)",
+      "version": "3.14.4150.0",
+      "publisher": "Python Software Foundation",
+      "install_date": "20260423"
+    },
+    {
+      "name": "Avid Effects",
+      "version": "26.4.0.175",
+      "publisher": "Avid Technology, Inc.",
+      "install_date": "20260516"
+    },
+    {
+      "name": "Epic Games Launcher",
+      "version": "1.3.176.0",
+      "publisher": "Epic Games, Inc.",
+      "install_date": "20260415"
+    },
+    {
+      "name": "Microsoft Visual C++ 2010  x64 Redistributable - 10.0.40219",
+      "version": "10.0.40219",
+      "publisher": "Microsoft Corporation",
+      "install_date": "20260714"
+    },
+    {
+      "name": "Python 3.14.4 Executables (64-bit)",
+      "version": "3.14.4150.0",
+      "publisher": "Python Software Foundation",
+      "install_date": "20260423"
+    },
+    {
+      "name": "PitchControl",
+      "version": "26.4.0.175",
+      "publisher": "Avid Technology, Inc.",
+      "install_date": "20260516"
+    },
+    {
+      "name": "ENE_External_Device_HAL",
+      "version": "1.0.14.0",
+      "publisher": "ENE Tech",
+      "install_date": "20260709"
+    },
+    {
+      "name": "Verbatim_SureFireGaming_Product",
+      "version": "1.0.3.11",
+      "publisher": "Verbatim",
+      "install_date": "20250916"
+    },
+    {
+      "name": "ENE_EHD_M2_HAL",
+      "version": "1.0.17.0",
+      "publisher": "ENE TECHNOLOGY INC.",
+      "install_date": "20260530"
+    },
+    {
+      "name": "Microsoft Visual C++ 2012 x64 Additional Runtime - 11.0.61030",
+      "version": "11.0.61030",
+      "publisher": "Microsoft Corporation",
+      "install_date": "20251208"
+    },
+    {
+      "name": "Avid Loopmasters Sample Pack",
+      "version": "1.0.0.11",
+      "publisher": "Avid Technology, Inc.",
+      "install_date": "20260516"
+    },
+    {
+      "name": "Microsoft Visual C++ 2013 x64 Additional Runtime - 12.0.40660",
+      "version": "12.0.40660",
+      "publisher": "Microsoft Corporation",
+      "install_date": "20260515"
+    },
+    {
+      "name": "Microsoft Visual C++ 2022 X64 Minimum Runtime - 14.51.36231",
+      "version": "14.51.36231",
+      "publisher": "Microsoft Corporation",
+      "install_date": "20260713"
+    },
+    {
+      "name": "REDlauncher",
+      "version": "4.2.0.4",
+      "publisher": "CD Projekt RED",
+      "install_date": "20251208"
+    },
+    {
+      "name": "Microsoft Visual C++ 2008 Redistributable - x64 9.0.30729.6161",
+      "version": "9.0.30729.6161",
+      "publisher": "Microsoft Corporation",
+      "install_date": "20260516"
+    },
+    {
+      "name": "Microsoft Windows Desktop Runtime - 6.0.36 (x64)",
+      "version": "48.144.23186",
+      "publisher": "Microsoft Corporation",
+      "install_date": "20260117"
+    },
+    {
+      "name": "NoteStack",
+      "version": "26.4.0.175",
+      "publisher": "Avid Technology, Inc.",
+      "install_date": "20260516"
+    },
+    {
+      "name": "Avid Pro Tools",
+      "version": "26.4.0.175",
+      "publisher": "Avid Technology, Inc.",
+      "install_date": "20260516"
+    },
+    {
+      "name": "Avid Cloud Client Services",
+      "version": "25.12.0.297",
+      "publisher": "Nome societ\u2026",
+      "install_date": "20260515"
+    },
+    {
+      "name": "AIR Xpand!2",
+      "version": "18.10.0.1448",
+      "publisher": "AIR Music Technology",
+      "install_date": "20260516"
+    },
+    {
+      "name": "Python 3.14.4 Standard Library (64-bit)",
+      "version": "3.14.4150.0",
+      "publisher": "Python Software Foundation",
+      "install_date": "20260423"
+    },
+    {
+      "name": "Human Lite Plugin (64 bit)",
+      "version": "1.1.1.1",
+      "publisher": "Mixed In Key LLC",
+      "install_date": "20260516"
+    },
+    {
+      "name": "Microsoft Visual C++ 2022 X64 Additional Runtime - 14.51.36231",
+      "version": "14.51.36231",
+      "publisher": "Microsoft Corporation",
+      "install_date": "20260713"
+    },
+    {
+      "name": "Python 3.14.4 Development Libraries (64-bit)",
+      "version": "3.14.4150.0",
+      "publisher": "Python Software Foundation",
+      "install_date": "20260423"
+    },
+    {
+      "name": "VMware Workstation",
+      "version": "26.0.0",
+      "publisher": "VMware, Inc.",
+      "install_date": "20260604"
+    },
+    {
+      "name": "Patriot Viper M2 SSD RGB",
+      "version": "1.1.0.3",
+      "publisher": "Patriot Memory",
+      "install_date": "20250916"
+    },
+    {
+      "name": "Python 3.14.4 Add to Path (64-bit)",
+      "version": "3.14.4150.0",
+      "publisher": "Python Software Foundation",
+      "install_date": "20260423"
+    },
+    {
+      "name": "Office 16 Click-to-Run Extensibility Component",
+      "version": "16.0.19127.20154",
+      "publisher": "Microsoft Corporation",
+      "install_date": "20260120"
+    },
+    {
+      "name": "Office 16 Click-to-Run Localization Component",
+      "version": "16.0.19127.20154",
+      "publisher": "Microsoft Corporation",
+      "install_date": "20260120"
+    },
+    {
+      "name": "Microsoft .NET Core Host FX Resolver - 3.1.8 (x64)",
+      "version": "24.96.29220",
+      "publisher": "Microsoft Corporation",
+      "install_date": "20260703"
+    },
+    {
+      "name": "Microsoft .NET Core Runtime - 3.1.8 (x64)",
+      "version": "24.96.29220",
+      "publisher": "Microsoft Corporation",
+      "install_date": "20260703"
+    },
+    {
+      "name": "Node.js",
+      "version": "24.15.0",
+      "publisher": "Node.js Foundation",
+      "install_date": "20260423"
+    },
+    {
+      "name": "ENE_MousePad_HAL",
+      "version": "1.0.2.0",
+      "publisher": "ENE TECHNOLOGY INC.",
+      "install_date": "20260709"
+    },
+    {
+      "name": "ENE_DRAM_RGB_AIO",
+      "version": "1.0.26.2",
+      "publisher": "Ene Tech.",
+      "install_date": "20260714"
+    },
+    {
+      "name": "ENE Video Capture Box HAL",
+      "version": "1.0.5.15",
+      "publisher": "Ene Tech.",
+      "install_date": "20250916"
+    },
+    {
+      "name": "Microsoft Visual C++ 2012 x64 Minimum Runtime - 11.0.50727",
+      "version": "11.0.50727",
+      "publisher": "Microsoft Corporation",
+      "install_date": "20260515"
+    },
+    {
+      "name": "Python 3.14.4 Documentation (64-bit)",
+      "version": "3.14.4150.0",
+      "publisher": "Python Software Foundation",
+      "install_date": "20260423"
+    },
+    {
+      "name": "Microsoft .NET Host FX Resolver - 6.0.36 (x64)",
+      "version": "48.144.23141",
+      "publisher": "Microsoft Corporation",
+      "install_date": "20260117"
+    },
+    {
+      "name": "Microsoft Visual C++ 2012 x64 Additional Runtime - 11.0.50727",
+      "version": "11.0.50727",
+      "publisher": "Microsoft Corporation",
+      "install_date": "20260515"
+    },
+    {
+      "name": "GitHub CLI",
+      "version": "2.96.0",
+      "publisher": "GitHub, Inc.",
+      "install_date": "20260719"
+    },
+    {
+      "name": "NVIDIA Driver grafico 596.49",
+      "version": "596.49",
+      "publisher": "NVIDIA Corporation",
+      "install_date": "20260513"
+    },
+    {
+      "name": "NVIDIA App 11.0.7.247",
+      "version": "11.0.7.247",
+      "publisher": "NVIDIA Corporation",
+      "install_date": "20260513"
+    },
+    {
+      "name": "NVIDIA MessageBus 3 for NvApp",
+      "version": "3.21",
+      "publisher": "NVIDIA Corporation",
+      "install_date": "20260513"
+    },
+    {
+      "name": "NVIDIA Backend",
+      "version": "11.0.7.247",
+      "publisher": "NVIDIA Corporation",
+      "install_date": "20260513"
+    },
+    {
+      "name": "NvCpl",
+      "version": "1.0",
+      "publisher": "NVIDIA Corporation",
+      "install_date": "20260513"
+    },
+    {
+      "name": "NVIDIA PhysX System Software 9.23.1019",
+      "version": "9.23.1019",
+      "publisher": "NVIDIA Corporation",
+      "install_date": "20250916"
+    },
+    {
+      "name": "NVIDIA FrameView SDK 1.7.12227.37421622",
+      "version": "1.7.12227.37421622",
+      "publisher": "NVIDIA Corporation",
+      "install_date": "20260513"
+    },
+    {
+      "name": "NVIDIA Driver audio HD 1.4.5.7",
+      "version": "1.4.5.7",
+      "publisher": "NVIDIA Corporation",
+      "install_date": "20260513"
+    },
+    {
+      "name": "NVIDIA Install Application",
+      "version": "2.1002.442.0",
+      "publisher": "NVIDIA Corporation",
+      "install_date": "20260513"
+    },
+    {
+      "name": "NVIDIA Container",
+      "version": "1.48",
+      "publisher": "NVIDIA Corporation",
+      "install_date": "20260513"
+    },
+    {
+      "name": "NVIDIA AIUser Container",
+      "version": "1.48",
+      "publisher": "NVIDIA Corporation",
+      "install_date": "20260513"
+    },
+    {
+      "name": "NVIDIA LocalSystem Container",
+      "version": "1.48",
+      "publisher": "NVIDIA Corporation",
+      "install_date": "20260513"
+    },
+    {
+      "name": "NVIDIA Session Container",
+      "version": "1.48",
+      "publisher": "NVIDIA Corporation",
+      "install_date": "20260513"
+    },
+    {
+      "name": "NVIDIA User Container",
+      "version": "1.48",
+      "publisher": "NVIDIA Corporation",
+      "install_date": "20260513"
+    },
+    {
+      "name": "NVIDIA NvDLISR",
+      "version": "1.0",
+      "publisher": "NVIDIA Corporation",
+      "install_date": "20260513"
+    },
+    {
+      "name": "NVIDIA Watchdog Plugin for NvContainer",
+      "version": "1.48",
+      "publisher": "NVIDIA Corporation",
+      "install_date": "20260513"
+    },
+    {
+      "name": "NVIDIA Telemetry Client",
+      "version": "19.5.13.0",
+      "publisher": "NVIDIA Corporation",
+      "install_date": "20260513"
+    },
+    {
+      "name": "NVIDIA ShadowPlay 11.0.7.0",
+      "version": "11.0.7.0",
+      "publisher": "NVIDIA Corporation",
+      "install_date": "20260513"
+    },
+    {
+      "name": "NVIDIA Virtual Audio 4.65.0.12",
+      "version": "4.65.0.12",
+      "publisher": "NVIDIA Corporation",
+      "install_date": "20260513"
+    },
+    {
+      "name": "Zabbix Agent2 Plugins (64-bit)",
+      "version": "7.4.9.2400",
+      "publisher": "Zabbix SIA",
+      "install_date": "20260417"
+    },
+    {
+      "name": "ToneLib-Zoom",
+      "version": "4.3.1.0",
+      "publisher": "Gadwin",
+      "install_date": "20260605"
+    },
+    {
+      "name": "Smart Backup (x64)",
+      "version": "3.24.0829.1",
+      "publisher": "Gigabyte",
+      "install_date": "20250916"
+    },
+    {
+      "name": "WD_BLACK D50",
+      "version": "1.0.9.0",
+      "publisher": "ENE TECHNOLOGY INC.",
+      "install_date": "20260709"
+    },
+    {
+      "name": "Python 3.14.4 Core Interpreter (64-bit)",
+      "version": "3.14.4150.0",
+      "publisher": "Python Software Foundation",
+      "install_date": "20260423"
+    },
+    {
+      "name": "Microsoft .NET Runtime - 6.0.36 (x64)",
+      "version": "48.144.23141",
+      "publisher": "Microsoft Corporation",
+      "install_date": "20260117"
+    },
+    {
+      "name": "PACE License Support Win64",
+      "version": "5.10.4.4699",
+      "publisher": "PACE Anti-Piracy, Inc.",
+      "install_date": "20260516"
+    },
+    {
+      "name": "Microsoft Visual C++ 2013 x64 Minimum Runtime - 12.0.40660",
+      "version": "12.0.40660",
+      "publisher": "Microsoft Corporation",
+      "install_date": "20260515"
+    },
+    {
+      "name": "AMD Ryzen Master SDK",
+      "version": "3.0.0.3620",
+      "publisher": "Advanced Micro Devices, Inc.",
+      "install_date": "20260709"
+    },
+    {
+      "name": "Microsoft Visual C++ 2012 x64 Minimum Runtime - 11.0.61030",
+      "version": "11.0.61030",
+      "publisher": "Microsoft Corporation",
+      "install_date": "20251208"
+    },
+    {
+      "name": "ENE_X_AIC_HAL",
+      "version": "1.0.6.3",
+      "publisher": "ENE TECHNOLOGY INC.",
+      "install_date": "20250916"
+    },
+    {
+      "name": "Microsoft .NET Core Host - 3.1.8 (x64)",
+      "version": "24.96.29220",
+      "publisher": "Microsoft Corporation",
+      "install_date": "20260703"
+    },
+    {
+      "name": "Microsoft .NET Host - 6.0.36 (x64)",
+      "version": "48.144.23141",
+      "publisher": "Microsoft Corporation",
+      "install_date": "20260117"
+    },
+    {
+      "name": "calibre 64bit",
+      "version": "9.8.0",
+      "publisher": "Kovid Goyal",
+      "install_date": "20260516"
+    },
+    {
+      "name": "ZOOM Guitar Lab",
+      "version": "7.3.0.130",
+      "publisher": "ZOOM Corporation",
+      "install_date": "20260525"
+    },
+    {
+      "name": "Python 3.14.4 Test Suite (64-bit)",
+      "version": "3.14.4150.0",
+      "publisher": "Python Software Foundation",
+      "install_date": "20260423"
+    },
+    {
+      "name": "Python 3.14.4 pip Bootstrap (64-bit)",
+      "version": "3.14.4150.0",
+      "publisher": "Python Software Foundation",
+      "install_date": "20260423"
+    },
+    {
+      "name": "OpenVPN 2.7.1-I001 amd64",
+      "version": "2.7.101",
+      "publisher": "OpenVPN, Inc.",
+      "install_date": "20260415"
+    },
+    {
+      "name": "WD P40 Game Drive",
+      "version": "1.0.2.18",
+      "publisher": "Western Digital Corporation",
+      "install_date": "20250916"
+    },
+    {
+      "name": "Microsoft Windows Desktop Runtime - 3.1.8 (x64)",
+      "version": "24.96.29220",
+      "publisher": "Microsoft Corporation",
+      "install_date": "20260703"
+    },
+    {
+      "name": "Windows Subsystem for Linux",
+      "version": "2.7.10.0",
+      "publisher": "Microsoft Corporation",
+      "install_date": "20260714"
+    },
+    {
+      "name": "PuTTY release 0.84 (64-bit)",
+      "version": "0.84.0.0",
+      "publisher": "Simon Tatham",
+      "install_date": "20260626"
+    },
+    {
+      "name": "Joplin 3.6.15",
+      "version": "3.6.15",
+      "publisher": "Laurent Cozic",
+      "install_date": ""
+    },
+    {
+      "name": "Amazon Kindle",
+      "version": "2.4.0.70904",
+      "publisher": "Amazon",
+      "install_date": ""
+    },
+    {
+      "name": "Claude",
+      "version": "1.22209.3",
+      "publisher": "Anthropic PBC",
+      "install_date": "20260719"
+    },
+    {
+      "name": "GitHub Desktop",
+      "version": "3.6.3",
+      "publisher": "GitHub, Inc.",
+      "install_date": "20260719"
+    },
+    {
+      "name": "Python 3.14.2",
+      "version": "3.14-64",
+      "publisher": "Python Software Foundation",
+      "install_date": "20260103"
+    },
+    {
+      "name": "Python 3.14.4 (64-bit)",
+      "version": "3.14.4150.0",
+      "publisher": "Python Software Foundation",
+      "install_date": ""
+    },
+    {
+      "name": "Microsoft Visual Studio Code (User)",
+      "version": "1.129.1",
+      "publisher": "Microsoft Corporation",
+      "install_date": "20260717"
+    }
+  ]
+}
